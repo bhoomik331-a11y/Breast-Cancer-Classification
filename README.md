@@ -33,6 +33,7 @@ Principal Component Analysis (PCA) was applied while retaining 95% of the varian
 2. Support Vector Machine (SVM)
 
 ## Model Evaluation
+
 Models were evaluated using:
 - Accuracy
 - Precision
@@ -40,7 +41,8 @@ Models were evaluated using:
 - F1-score
 - Confusion Matrix
 - Classification Report
-- ## Model Performance Results
+
+## Model Performance Results
 
 | Metric | Logistic Regression | SVM |
 |---|---:|---:|
